@@ -50,3 +50,23 @@ If you plan to use `GestureViews` inside `ViewPager` you should additionally cal
 
     gestureView.getController().enableScrollInViewPager(viewPager);
 
+#### Listeners
+
+You can listen for state changes (position, zoom, rotation):
+
+    addOnStateChangeListener(OnStateChangeListener listener)
+
+    removeOnStateChangeListener(OnStateChangeListener listener)
+
+You can also listen for additional gestures:
+
+* onDown
+* onSingleTapUp
+* onSingleTapConfirmed
+* onLongPress
+* onDoubleTap
+
+with:
+
+    setOnGesturesListener(OnGestureListener listener)
+

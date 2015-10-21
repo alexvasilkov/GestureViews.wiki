@@ -1,4 +1,4 @@
-Wiki content:
+Table of content:
 
 * [[Usage]]
 * [[Settings]]

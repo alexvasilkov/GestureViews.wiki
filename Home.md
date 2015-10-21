@@ -1,1 +1,4 @@
-Welcome to the GestureViews wiki!
+Wiki content:
+
+* [[Usage|Usage]]
+* [[Settings|Settings]]

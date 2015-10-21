@@ -33,17 +33,16 @@ Or add `GestureFrameLayout`:
             .setPanEnabled(true)
             .setZoomEnabled(true)
             .setDoubleTapEnabled(true)
+            .setRotationEnabled(false)
             .setOverscrollDistance(0f, 0f)
             .setOverzoomFactor(2f)
-            .setRotationEnabled(false)
             .setFillViewport(false)
             .setFitMethod(Settings.Fit.INSIDE)
             .setGravity(Gravity.CENTER);
 
 Note: example above shows default values, you will not need to set them yourself.
 
-See also full settings list with descriptions.
-TODO: add link
+See also [[full settings list with descriptions|Settings]].
 
 #### ViewPager
 

@@ -33,7 +33,7 @@ If your starting and/or destination views sources are different from RecyclerVie
 
 Good news is that you will not need to manually keep views in sync between different sources, that work is already done by `ViewsCoordinator` class. You will also not need to implement views animator yourself (`ViewsTransitionAnimator` is here to help), but you will need to provide special `OnRequestViewListener` object with method:
 
-    onRequestView(ID id)
+    void onRequestView(ID id)
 
 This method will be called when item with given id was requested to be opened. Your responsibility will be to find correct view (scrolling views if needed) and set it back to `ViewsTransitionAnimator` with either `setFromView(ID id, View fromView)` or `setToView(ID id, AnimatorView toView)` methods. You should do the same also if view for given item was changed for any reason.
 

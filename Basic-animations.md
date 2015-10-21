@@ -1,5 +1,3 @@
-#### Basic animation
-
 You can animate opening from any view to `GestureView` with `gestureView.getPositionAnimator()`.
 
 To start animation call:

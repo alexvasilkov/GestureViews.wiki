@@ -1,0 +1,53 @@
+#### Basic usage
+
+Just add `GestureImageView` to your layout:
+
+    <com.alexvasilkov.gestures.views.GestureImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+Or add `GestureFrameLayout`:
+
+    <com.alexvasilkov.gestures.views.GestureFrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- GestureFrameLayout can contain only one child -->
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- Layout content goes here -->
+
+        </FrameLayout>
+
+    </com.alexvasilkov.gestures.views.GestureFrameLayout>
+
+#### Setup
+
+`GestureViews` can be customised using `gestureView.getController().getSettings()`:
+
+    gestureView.getController().getSettings()
+            .setMaxZoom(2f)
+            .setPanEnabled(true)
+            .setZoomEnabled(true)
+            .setDoubleTapEnabled(true)
+            .setOverscrollDistance(0f, 0f)
+            .setOverzoomFactor(2f)
+            .setRotationEnabled(false)
+            .setFillViewport(false)
+            .setFitMethod(Settings.Fit.INSIDE)
+            .setGravity(Gravity.CENTER);
+
+Note: example above shows default values, you will not need to set them yourself.
+
+See also full settings list with descriptions.
+TODO: add link
+
+#### ViewPager
+
+If you plan to use `GestureViews` inside `ViewPager` you should additionally call:
+
+    gestureView.getController().enableScrollInViewPager(viewPager);
+

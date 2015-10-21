@@ -1,4 +1,5 @@
 * Allow set different values as double tap max zoom
+* Allow limit max image size (zoom level) in pixels or as fraction of view size
 * Preserve state when full image is loaded above thumbnail
 * Set bigger view pager scroll slop when panning. Or disable view pager scroll when zoomed.
 * Zoom out from full image to initial position in list

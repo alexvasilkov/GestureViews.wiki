@@ -70,3 +70,10 @@ with:
 
     setOnGesturesListener(OnGestureListener listener)
 
+#### Animations
+
+See [[Basic animations]] and [[Advanced animations]] pages for more info.
+
+#### Custom views
+
+See [[Custom views]] page.

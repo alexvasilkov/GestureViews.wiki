@@ -4,5 +4,6 @@ Wiki content:
 * [[Settings]]
 * [[Basic animations]]
 * [[Advanced animations]]
+* [[Custom views]]
 
 [[TODO]]

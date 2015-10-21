@@ -1,4 +1,5 @@
 Wiki content:
 
-* [[Usage|Usage]]
-* [[Settings|Settings]]
+* [[Usage]]
+* [[Settings]]
+* [[Basic animations]]

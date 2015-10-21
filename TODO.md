@@ -1,3 +1,5 @@
+* Add support for opening animation from ListView (similar to RecyclerView)
+* Add custom sources for opening animation (better API)
 * Allow set different values as double tap max zoom
 * Allow limit max image size (zoom level) in pixels or as fraction of view size
 * Preserve state when full image is loaded above thumbnail

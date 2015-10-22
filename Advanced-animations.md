@@ -27,6 +27,12 @@ Created animator will have similar API as used in [[basic animations|Basic anima
 
 Where `ID` is id of the item to be opened. If items positions are stable you may use positions as ids and use `SimpleViewsTracker` which only requires method `getViewForPosition(int position)` to be implemented.
 
+#### Optimizations
+
+ViewPager does not support views recycling by default, but it is very important thing to make user experience smooth. `RecyclePagerAdapter` is built into the library and addresses this issue by using ViewHolder pattern (similar to `RecyclerView`).
+
+You can find few other optimizations (like clearing ViewPager when exiting full screen mode) in [advanced sample](https://github.com/alexvasilkov/GestureViews/blob/master/sample/src/main/java/com/alexvasilkov/gestures/sample/activities/AdvancedDemoActivity.java).
+
 #### Custom animation
 
 If your starting and/or destination views sources are different from RecyclerView / ViewPager than you'll need to implement custom animation logic.

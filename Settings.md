@@ -30,11 +30,6 @@ Default is **false**.
 Overscroll distance in pixels. User will be able to "over scroll" up to this distance. Cannot be < 0.  
 Default is to no overscroll **(0f, 0f)**.
 
-##### setFillViewport(boolean isFitViewport)
-
-If set to `true` small image will be scaled to fit entire viewport (or entire movement area if it was set) even if this will require zoom level above max zoom level.  
-Default is **false**.
-
 ##### setOverzoomFactor(float factor)
 
 Overzoom factor. User will be able to "over zoom" up to this factor. Cannot be < 1.  
@@ -42,7 +37,7 @@ Default is **2f**.
 
 ##### setFillViewport(boolean isFitViewport)
 
-If set to true small image will be scaled to fit entire viewport (or entire movement area if it was set) even if this will require zoom level above max zoom level.  
+If set to `true` small image will be scaled to fit entire viewport (or entire movement area if it was set) even if this will require zoom level above max zoom level.  
 Default is **false**.
 
 ##### setFitMethod(Fit fitMethod)

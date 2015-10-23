@@ -1,5 +1,3 @@
-#### Basic usage
-
 Just add `GestureImageView` to your layout:
 
     <com.alexvasilkov.gestures.views.GestureImageView

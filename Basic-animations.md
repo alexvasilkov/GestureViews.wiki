@@ -1,5 +1,7 @@
 You can animate opening from any view to `GestureView` with `gestureView.getPositionAnimator()`.
 
+To make it possible your should have small "from" view and full screen "to" `GestureView`, both views should hold same content (image). Once views are ready you can use next methods of `PositionAnimator` to perform animation.
+
 To start animation call:
 
     enter(View from, boolean withAnimation)

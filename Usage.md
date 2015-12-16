@@ -75,3 +75,7 @@ See [[Basic animations]] and [[Advanced animations]] pages for more info.
 #### Custom views
 
 See [[Custom views]] page.
+
+#### Image cropping
+
+See [[Image cropping]] page.

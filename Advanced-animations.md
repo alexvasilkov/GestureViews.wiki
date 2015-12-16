@@ -4,7 +4,7 @@ Often you may want to animate images opening from list (ListView, RecyclerView, 
 
 #### Out of the box
 
-If you need to animate from RecyclerView into ViewPager you may use `ViewsTransitionBuilder`:
+If you need to animate from RecyclerView (or ListView) into ViewPager you may use `ViewsTransitionBuilder`:
 
     animator = new ViewsTransitionBuilder<ID>()
             .fromRecyclerView(recyclerView, viewsTracker)

@@ -14,4 +14,6 @@ When you are ready to crop image just call:
 
 Resulting bitmap will be a cropped area (as specified with `setMovementArea(areaW, areaH)`) of currently shown image.
 
+You can also use `FinderView` to draw cropping area overlay. It uses `Settings` object from corresponding `GestureImageView` and can animate cropping area bounds changes.
+
 See also [sample activity](https://github.com/alexvasilkov/GestureViews/blob/master/sample/src/main/java/com/alexvasilkov/gestures/sample/activities/PhotoCropActivity.java).

@@ -59,6 +59,7 @@ You can listen for state changes (position, zoom, rotation):
 You can also listen for additional gestures:
 
 * onDown
+* onUpOrCancel
 * onSingleTapUp
 * onSingleTapConfirmed
 * onLongPress

@@ -32,6 +32,7 @@ Or add `GestureFrameLayout`:
             .setZoomEnabled(true)
             .setDoubleTapEnabled(true)
             .setRotationEnabled(false)
+            .setRestrictRotation(false)
             .setOverscrollDistance(0f, 0f)
             .setOverzoomFactor(2f)
             .setFillViewport(false)

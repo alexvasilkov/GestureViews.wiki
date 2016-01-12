@@ -25,6 +25,12 @@ Default is **true**.
 Whether rotation gesture is enabled or not.  
 Default is **false**.
 
+##### setRestrictRotation(boolean restrict)
+
+Whether image rotation should stick to 90 degrees intervals or can be free.  
+Only applied if `isRestrictBounds()` is true.  
+Default is **false**.
+
 ##### setOverscrollDistance(float distanceX, float distanceY)
 
 Overscroll distance in pixels. User will be able to "over scroll" up to this distance. Cannot be < 0.  

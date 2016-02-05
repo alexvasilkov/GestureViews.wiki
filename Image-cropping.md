@@ -1,4 +1,4 @@
-To implement image cropping screen you should use 'GestureImageView' with next configuration:
+To implement image cropping screen you should use `GestureImageView` with next configuration:
 
     gestureImageView.getController().getSettings()
             .setFitMethod(Settings.Fit.OUTSIDE)

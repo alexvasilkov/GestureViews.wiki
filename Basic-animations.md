@@ -40,4 +40,4 @@ In most cases you will need to listen for opening animation state to update othe
 
 Animation duration can be set with:
 
-    setDuration(long duration)
+    gestureView.getPositionAnimator().setDuration(long duration)

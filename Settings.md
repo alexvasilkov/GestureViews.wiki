@@ -98,11 +98,20 @@ Re-enable all gestures disabled by `disableGestures()` method.
 Movement area size.  
 Viewport area will be used instead if no movement area is specified.
 
-##### setRestrictBounds(boolean isRestrictBounds)
+##### disableBounds()
 
-Whether image transformations should be kept in bounds or not.  
-Can be set to **false** during animation to make it smoother, but you should ensure end state of animation is within bounds.  
-Default value is **true**.
+Disable bounds restrictions.
+Calls to this method are counted, so if you called it N times you should call `enableBounds()` N times to re-enable bounds restrictions.
+Useful when you need to temporary disable bounds restrictions during animation.
+
+##### enableBounds()
+
+Re-enable bounds restrictions disabled by `disableBounds()` method.
+
+##### setAnimationsDuration(long duration)
+
+Animations durations.  
+Default value is **300L**.
 
 ##### setViewport(int w, int h)
 
@@ -111,4 +120,3 @@ Viewport size. Should only be used when implementing custom `GestureView`.
 ##### setImage(int w, int h)
 
 Full image size. Should only be used when implementing custom `GestureView`.
-

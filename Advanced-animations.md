@@ -6,26 +6,33 @@ Often you may want to animate images opening from list (ListView, RecyclerView, 
 
 If you need to animate from RecyclerView (or ListView) into ViewPager you may use `ViewsTransitionBuilder`:
 
-    animator = new ViewsTransitionBuilder<ID>()
-            .fromRecyclerView(recyclerView, viewsTracker)
-            .intoViewPager(viewPager, viewsTracker)
-            .build();
+```Java
+animator = GestureTransitions.from(recyclerView, fromTracker).into(viewPager, intoTracker);
+```
 
-Where `viewsTracker` is a helper object with methods:
+Where `fromTracker` is a helper object with methods:
+```Java
+int getPositionById(ID id);
+View getViewById(ID id);
+```
 
-    int getPositionForId(ID id);
-    ID getIdForPosition(int position);
-    View getViewForPosition(int position);
+And `intoTracker` is a helper object with methods:
+```Java
+ID getIdByPosition(int position);
+int getPositionById(ID id);
+View getViewById(ID id);
+```
 
-Created animator will have similar API as used in [[basic animations|Basic animations]]:
+Created animator will have next API:
+```Java
+enter(ID id, boolean withAnimation);
+exit(boolean withAnimation);
+isLeaving();
+addPositionUpdateListener(PositionUpdateListener listener);
+removePositionUpdateListener(PositionUpdateListener listener);
+```
 
-    enter(ID id, boolean withAnimation)
-    exit(boolean withAnimation)
-    isLeaving()
-    addPositionUpdateListener(PositionUpdateListener listener)
-    removePositionUpdateListener(PositionUpdateListener listener)
-
-Where `ID` is id of the item to be opened. If items positions are stable you may use positions as ids and use `SimpleViewsTracker` which only requires method `getViewForPosition(int position)` to be implemented.
+Where `ID` is id of the item to be opened. If items positions are stable you may use positions as ids and use `SimpleTracker` which only requires method `getViewAt(int position)` to be implemented.
 
 See also [simple ListView](https://github.com/alexvasilkov/GestureViews/blob/master/sample/src/main/java/com/alexvasilkov/gestures/sample/activities/Ex5ListTransitionActivity.java) and [advanced RecyclerView](https://github.com/alexvasilkov/GestureViews/blob/master/sample/src/main/java/com/alexvasilkov/gestures/sample/activities/Ex6AdvancedDemoActivity.java) examples.
 
@@ -40,16 +47,16 @@ You can find few other optimizations (like clearing ViewPager when exiting full 
 If your starting and/or destination views sources are different from RecyclerView / ViewPager than you'll need to implement custom animation logic.
 
 Good news is that you will not need to manually keep views in sync between different sources, that work is already done by `ViewsCoordinator` class. You will also not need to implement views animator yourself (`ViewsTransitionAnimator` is here to help), but you will need to provide special `OnRequestViewListener` object with method:
-
-    void onRequestView(ID id)
+```Java
+void onRequestView(ID id);
+```
 
 This method will be called when item with given id was requested to be opened. Your responsibility will be to find correct view (scrolling views if needed) and set it back to `ViewsTransitionAnimator` with either `setFromView(ID id, View fromView)` or `setToView(ID id, AnimatorView toView)` methods. You should do the same also if view for given item was changed for any reason.
 
 Creation of custom animator will look like this:
-
-    animator = new ViewsTransitionAnimator<>();
-    animator.setFromListener(fromListener);
-    animator.setToListener(toListener);
+```Java
+animator = GestureTransitions.from(fromListener).into(toListener);
+```
 
 Where "from" and "to" listeners are helper objects described above.
 

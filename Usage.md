@@ -28,6 +28,7 @@ Or add `GestureFrameLayout`:
 
     gestureView.getController().getSettings()
             .setMaxZoom(2f)
+            .setDoubleTapZoom(-1f) // Falls back to max zoom level
             .setPanEnabled(true)
             .setZoomEnabled(true)
             .setDoubleTapEnabled(true)

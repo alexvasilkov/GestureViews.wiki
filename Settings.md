@@ -5,6 +5,11 @@ You can get `Settings` with `gestureView.getController().getSettings()`.
 Max zoom level.  
 Default is **2f**.
 
+##### setDoubleTapZoom(float doubleTapZoom)
+
+Double tap zoom level, should not be greater than max zoom level.  
+Default is **-1f**, means max zoom level will be used as double tap level.
+
 ##### setPanEnabled(boolean enabled)
 
 Whether panning is enabled or not.  
